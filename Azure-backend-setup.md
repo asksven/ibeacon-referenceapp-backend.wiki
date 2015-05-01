@@ -3,7 +3,8 @@
 #2. SQL Database
 1. Create a SQL Database
 2. Name = ibeaconref-database, Region = West Europe
-3. create a table "AllEvents" with following structure
+3. Allow Azure Services to connect to the database (!Important!)
+4. create a table "AllEvents" with following structure
     `   
     CREATE TABLE [dbo].[AllEvents]
     (
