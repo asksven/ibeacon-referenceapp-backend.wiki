@@ -6,7 +6,7 @@
 3. Allow Azure Services to connect to the database (!Important!)
 4. create a table "AllEvents" with following structure
        
->    CREATE TABLE [dbo].[AllEvents]
+>    CREATE TABLE \[dbo\].\[AllEvents\]
 >    (
 >        [Id] INT NOT NULL PRIMARY KEY, 
 >        [DeviceId] NVARCHAR(50) NULL, 
