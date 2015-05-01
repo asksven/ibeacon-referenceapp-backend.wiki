@@ -4,14 +4,14 @@
 1. Create a SQL Database
 2. Name = ibeaconref-database, Region = West Europe
 3. create a table "AllEvents" with following structure
-`CREATE TABLE [dbo].[AllEvents]
-(
-    [Id] INT NOT NULL PRIMARY KEY, 
-    [DeviceId] NVARCHAR(50) NULL, 
-    [TimeUTC] DATETIME NULL, 
-    [Region] NVARCHAR(50) NULL, 
-    [Action] NVARCHAR(50) NULL
-)`
+> CREATE TABLE [dbo].[AllEvents]
+> (
+>     [Id] INT NOT NULL PRIMARY KEY, 
+>     [DeviceId] NVARCHAR(50) NULL, 
+>     [TimeUTC] DATETIME NULL, 
+>     [Region] NVARCHAR(50) NULL, 
+>     [Action] NVARCHAR(50) NULL
+> )
 
 #Streaming Analytics
 ##"All Events" Job
