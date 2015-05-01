@@ -14,7 +14,7 @@
         [Action] NVARCHAR(50) NULL
     )
 ```
-5. create a clustered index
+5. create a clustered index (mandatory)
 ```
     CREATE CLUSTERED INDEX \[AllEvents\]
         ON \[dbo\].\[AllEvents\](\[DeviceId\] ASC);
