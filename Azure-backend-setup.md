@@ -20,4 +20,4 @@
 1. Name = ibeaconref-allevents
 2. Create input "ibeaconref-input" to the Event Hub create in 1.
 3. Create a query to retrieve all data: SELECT * FROM [ibeaconref-input]
-4. Create an output to the database created in 2. into table "AllEvents"
+4. Create an output to the database created in 2. into table "AllEvents". If the connection test fails you may need to add the IP address to the firewall rules of the database
