@@ -15,9 +15,10 @@
     )
 ```
 5. create a clustered index
->    CREATE CLUSTERED INDEX \[AllEvents\]
->        ON \[dbo\].\[AllEvents\](\[DeviceId\] ASC);
-    
+```
+    CREATE CLUSTERED INDEX \[AllEvents\]
+        ON \[dbo\].\[AllEvents\](\[DeviceId\] ASC);
+```    
 #Streaming Analytics
 ##"All Events" Job
 1. Name = ibeaconref-allevents
