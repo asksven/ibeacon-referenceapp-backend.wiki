@@ -35,6 +35,7 @@ CREATE TABLE [dbo].[EventsOverTime]
 ( 
         [Time] DATETIME NULL,
         [Region] NVARCHAR(50) NULL, 
+        [Action] NVARCHAR(50) NULL, 
         [Events] BIGINT NULL
 )
 CREATE CLUSTERED INDEX [EventsOverTime]
